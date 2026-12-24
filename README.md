@@ -1,5 +1,7 @@
 # AP Physics 1
 
+![GitHub License](https://img.shields.io/github/license/kreier/app1)
+
 Documentation of 2021-2022 at SSIS
 
 In 2021 the number of topics in this AP course was reduced from 10 to 7. Waves and electricity are no longer part of this course. The remaining 7 topics and their subtopics are:
