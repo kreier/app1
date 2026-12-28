@@ -1,5 +1,3 @@
-# 1 Kinematics
+# 8 Labs
 
-- 1.1 Position, Velocity and Acceleration
-- 1.2 Representations of Motion
-
+Lab documentation for the 2021–2022 AP Physics 1 course has not yet been uploaded to this folder.
